@@ -1,0 +1,35 @@
+{
+  "name": "contact-form-mongodb",
+  "version": "1.0.0",
+  "description": "A complete contact form system with MongoDB integration, beautiful UI, and admin dashboard",
+  "main": "app.js",
+  "author": "Your Name",
+  "license": "MIT",
+  "keywords": [
+    "contact-form",
+    "mongodb",
+    "express",
+    "nodejs",
+    "form-validation",
+    "rest-api"
+  ],
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "engines": {
+    "node": ">=14.0.0",
+    "npm": ">=6.0.0"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "mongoose": "^7.5.0",
+    "cors": "^2.8.5",
+    "express-validator": "^7.0.0",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
